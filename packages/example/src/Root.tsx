@@ -157,6 +157,7 @@ import RemoteVideo from './RemoteVideo';
 import {RetryDelayRender} from './RetryDelayRender';
 import {RiveEffectsTestbed} from './Rive/RiveEffects';
 import RiveVehicle from './Rive/RiveExample';
+import {SangNgengat} from './SangNgengat';
 import {ScalePath} from './ScalePath';
 import {SchemaTest, schemaTestSchema} from './SchemaTest';
 import {Scripts} from './Scripts';
@@ -3352,6 +3353,14 @@ export const Index: React.FC = () => {
 				height={720}
 				fps={30}
 				durationInFrames={30}
+			/>
+			<Composition
+				id="sang-ngengat"
+				component={SangNgengat}
+				width={1080}
+				height={1920}
+				fps={30}
+				durationInFrames={580}
 			/>
 			<Folder name="error-overlay">
 				<Composition
