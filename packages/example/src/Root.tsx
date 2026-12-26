@@ -129,6 +129,7 @@ import {IntrinsicDurationLoopTestbed} from './IntrinsicDurationLoopTestbed';
 import {KeyframeTrimTestbed} from './KeyframeTrimTestbed';
 import {Layers} from './Layers';
 import {LongAudio} from './LongAudio';
+import {MalingTelur} from './MalingTelur';
 import {ManyAudio} from './ManyAudio';
 import {HandleAudioRenderError} from './MediaErrorHandling/HandleAudioRenderError';
 import {InfiniteAudio} from './MediaErrorHandling/InfiniteAudio';
@@ -3353,6 +3354,14 @@ export const Index: React.FC = () => {
 				height={720}
 				fps={30}
 				durationInFrames={30}
+			/>
+			<Composition
+				id="maling-telur"
+				component={MalingTelur}
+				width={1080}
+				height={1920}
+				fps={30}
+				durationInFrames={240}
 			/>
 			<Composition
 				id="sang-ngengat"
